@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "crop": "Tomato",
+    "disease": "Early Blight",
+    "pathogen": "Alternaria solani",
+    "symptoms": ["dark brown spots", "yellow leaves", "concentric rings"],
+    "treatment": "Prune lower leaves and apply Mancozeb or copper fungicide."
+  },
+  {
+    "id": 2,
+    "crop": "Potato",
+    "disease": "Late Blight",
+    "pathogen": "Phytophthora infestans",
+    "symptoms": ["water-soaked lesions", "white mold", "stem rot"],
+    "treatment": "Remove infected foliage and apply preventive fungicide."
+  },
+  {
+    "id": 3,
+    "crop": "Rice",
+    "disease": "Rice Blast",
+    "pathogen": "Magnaporthe oryzae",
+    "symptoms": ["diamond lesions", "gray center", "neck rot"],
+    "treatment": "Use resistant varieties and avoid excess nitrogen."
+  }
+]
