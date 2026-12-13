@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plant Disease Information System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Plant Disease Information System</h1>
+    <p>Search crop diseases, symptoms, and treatments.</p>
+  </header>
+  <main>
+    <input type="text" id="searchInput" placeholder="Search crop, disease, or symptom..." />
+    <div id="cards" class="grid">
+      <article class="card">
+        <h2>Tomato Early Blight</h2>
+        <p><strong>Crop:</strong> Tomato</p>
+        <p><strong>Symptoms:</strong> Dark brown concentric spots on older leaves, yellowing.</p>
+        <p><strong>Treatment:</strong> Remove lower leaves and apply copper fungicide.</p>
+      </article>
+      <article class="card">
+        <h2>Potato Late Blight</h2>
+        <p><strong>Crop:</strong> Potato</p>
+        <p><strong>Symptoms:</strong> Water-soaked dark patches and white mold growth.</p>
+        <p><strong>Treatment:</strong> Destroy infected plants and use preventive fungicide.</p>
+      </article>
+      <article class="card">
+        <h2>Rice Blast</h2>
+        <p><strong>Crop:</strong> Rice / Paddy</p>
+        <p><strong>Symptoms:</strong> Diamond-shaped lesions with dark borders on leaves.</p>
+        <p><strong>Treatment:</strong> Use resistant varieties and avoid excess nitrogen.</p>
+      </article>
+    </div>
+  </main>
+  <script>
+    const input = document.getElementById("searchInput");
+    const cards = document.querySelectorAll(".card");
+    input.addEventListener("input", () => {
+      const q = input.value.toLowerCase();
+      cards.forEach(c => c.style.display = c.textContent.toLowerCase().includes(q) ? "block" : "none");
+    });
+  </script>
+</body>
+</html>
